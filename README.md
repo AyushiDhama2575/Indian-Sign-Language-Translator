@@ -9,3 +9,13 @@ An innovative AI-powered Indian Sign Language (ISL) Translator designed for assi
 
 ## Acknowledgment & Video Source
 The sign language demonstration videos used in this project have been sourced and adapted from the YouTube channel: **Indian Sign Language (ISL) - RKMVV - CBE** for educational and accessibility purposes.
+## Demo Video
+
+
+https://github.com/user-attachments/assets/e69e494b-4df2-4d96-8172-5c33deee8584
+
+
+
+## Improvements
+- **LLM Data:** Expand training/reference data.
+- **System Voice (Add-on):** Add Bhashini API for multi-language Indian speech (currently Hindi-only).
